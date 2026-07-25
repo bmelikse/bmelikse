@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey there 👋 I'm Boris
 
-<!--
-**bmelikse/bmelikse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student based in Yerevan, Armenia — studying at 42 Yerevan and Plekhanov University simultaneously.
 
-Here are some ideas to get you started:
+This profile is where I put things I've actually built. Mostly systems-level stuff in C and Python right now, with more coming as I go deeper into the 42 curriculum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## What I work with
+
+- **Languages:** C, Python, (learning) Lua
+- **Topics:** Algorithms, data structures, Unix/Linux, systems programming
+- **Tools:** Git, VS Code, shell
+
+---
+
+## A bit about me
+
+- 📍 Yerevan, Armenia
+- 🎮 Community manager for a well-known Roblox game with 60k+ Discord members
+- 🏎️ Collected every Lamborghini production model in history — [lambomodels.com](https://lambomodels.com)
+- 🧩 Multiple Armenian national records in speedcubing
+
+---
+
+*Always building. Always learning.*
